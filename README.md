@@ -1,6 +1,6 @@
 # Analisis Sentimen Ulasan Aplikasi BCA Mobile (Google Play Store)
 
-**Author:** Muhammad Ajar Danu Wiratama ([GitHub: @ajardanu](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fajardanu))  
+**Author:** Muhammad Ajar Danu Wiratama 
 **Domain:** Retail Banking / Indonesian NLP & Sentiment Analytics  
 **Pipeline:** Web Scraping (`google-play-scraper`) -> Indonesian NLP Preprocessing -> Lexicon Labeling (3 Kelas) -> TF-IDF -> Logistic Regression, SVM (SMOTE), & Deep Learning MLP
 
